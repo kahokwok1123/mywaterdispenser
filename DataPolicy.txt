@@ -1,0 +1,23 @@
+1. Introduction
+This Privacy Policy explains how [Your App Name] (“we”, “us”, or “our”) collects, uses, and protects your location data when you use our mobile application. By using [Your App Name], you agree to the terms outlined below.
+
+2. Data Collected
+GPS Location: Our app only collects your device’s GPS location to provide location-based services and features.
+
+3. Purpose of Location Data
+We use your location data solely for app functionality, such as helping you access relevant features based on your current location.
+
+No additional personal information is collected.
+
+4. Data Sharing
+No Third-Party Sharing: We do not share your location data with third parties.
+
+Your location data is never sold or distributed to marketers or advertisers.
+
+5. Data Storage & Security
+Location data is processed securely and is stored locally on your device where possible.
+
+6. User Control
+You can revoke location permissions through your device settings at any time.
+
+Rejecting location access may limit app functionality.
